@@ -1,4 +1,5 @@
-# [[sqlalchemy-tutorial](https://github.com/pai-jk/sqlalchemy-tutorial)](https://github.com/pai-jk/sqlalchemy-tutorial)
+# sqlalchemy-tutorial
+https://github.com/craftsangjae/sqlalchemy-tutorial 레포지토리를 학습한 내용입니다.
 
 해당 래포지토리는 sqlalchemy 패키지를 이용하여 다음과 같은 동작을 이해하는 목적을 가진다.
 
